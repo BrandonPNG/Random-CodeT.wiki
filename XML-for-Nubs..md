@@ -115,6 +115,29 @@ Like so
 
 Next up is the Index! these are a bit more complicated so here's a picture to help you out.
 
+![](https://github.com/BorksGreatMemes/Random-CodeT/blob/master/5b2b7bac20d54047ab1698db292412ad.png)
 
+So lets say we want our sprite to be in the spot of the Elvish Craft Quiver. Your index would look like
 
+` <Index>0x36</Index>`
+
+It might take some time to get it memorized but this is how it works. After a bit, it wont be so hard!
+
+Now lets add the sprites into your Object, like so
+
+     <Object type="0x400a" id="Ring of Unbound Defense">
+     <Class>Equipment</Class>
+     <Item/>
+     <Texture>
+     <File>lofiObj6</File>
+     <Index>0x36</Index>
+     </Texture>
+
+Ah yes.. The gold ol Ring of unbound defense that looks like a Elvish craft quiver. Next we do the slot type. 
+
+**SlotType **
+
+Pretty simple, What slot does this item to into? well you specify that here
+
+`<SlotType>9</SlotType>`
 
