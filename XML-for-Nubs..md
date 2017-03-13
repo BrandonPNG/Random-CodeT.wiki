@@ -37,6 +37,11 @@ Now after you choose a snazzy combo of numbers and or letters for the object typ
 
 `<Object type="0x400a">`
 
+Object types are hexadecimal! you can create a randomly generated one here - 
+http://www.binaryhexconverter.com/decimal-to-hex-converter
+
+Thanks to Mini for pointing that out~
+
 Next we create the ID of the item. The id of a XML can be anything, but most of the time its just the name. Ids look like this 
 
 `id="Ring of Unbound Attack"`
