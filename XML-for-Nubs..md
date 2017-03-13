@@ -206,3 +206,73 @@ Now there are higher tier items like Staff of the Vital Unity. But these aren't 
      </Texture>
      <SlotType>9</SlotType>
      <Tier>6</Tier>
+
+**Description**
+
+I'm sure you know what a description is? right?.. I hope so... 
+make a description using this
+
+ `<Description>I'm a ring that boosts defense :D ninjas should probably wear me</Description>`
+
+Sometimes you might see them like this.
+
+ `<Description>{equip.A_sword_that,_when_held_by_one_true_of_heart,_will_release_}</Description>`
+
+Don't do that. 
+
+Lets add this description to our item! 
+
+     <Object type="0x400a" id="Ring of Unbound Defense">
+     <Class>Equipment</Class>
+     <Item/>
+     <Texture>
+     <File>lofiObj6</File>
+     <Index>0x36</Index>
+     </Texture>
+     <SlotType>9</SlotType>
+     <Tier>6</Tier>
+     <Description>I'm a ring that boosts defense :D ninjas should probably wear me</Description>
+
+Simple yea? Lets continue!
+
+
+
+
+### What are you making?
+
+What are you making? if its an item that can shoot a projectile this is how its done
+
+    <Projectile>
+         <ObjectId>Fire Bullet</ObjectId>
+         <Speed>130</Speed>
+         <MinDamage>150</MinDamage>
+         <MaxDamage>175</MaxDamage>
+         <LifetimeMS>260</LifetimeMS>
+         <Size>75</Size>
+    </Projectile>
+
+In <Projectile></Projectile> you add what it shoots, how much damage it does and how long the bullet is. and any other cool things you want it to do
+
+`<ObjectId>Fire Bullet</ObjectId>` here you put the ObjectId of the projectile you want to use. Remember OjbectId? 
+you can easily find Objects and their Ids / names on the DPS calculator. 
+
+http://www.pfiffel.com/dps/
+
+    <MinDamage>150</MinDamage>
+    <MaxDamage>175</MaxDamage>
+
+I'm sure you know what this means. Minimum amount of damage that can be done and the maximum that can be done.
+
+`<Speed>130</Speed>`
+
+How fast the projectile will travel when shot. This also effects the lifetime!
+
+`<LifetimeMS>260</LifetimeMS>`
+
+Lifetime is how far the projectile will travel. this is affected by the speed as well! 
+
+`<Size>75</Size>` 
+
+Size is how big the projectile is! 
+
+
