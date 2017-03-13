@@ -85,5 +85,23 @@ Next for an item all you put is <Item/>. Like so
 
 **Sprites!!!**
 
-Y'all were waiting for this huh? Well now's your time! let your mind run wild and create something awesome for your or another server! WAIT! I can already hear you typing Rotmg Art Maker! Well don't. Servers have no way of downloading these items and using them for the server unless we copy it pixel for pixel. use something like Icofx, Grafx2 or Paint.net
+Y'all were waiting for this huh? Well now's your time! let your mind run wild and create something awesome for your or another server! WAIT! I can already hear you typing Rotmg Art Maker! Well don't. Servers have no way of downloading these items and using them for the server unless we copy it pixel for pixel. use something like Icofx, Grafx2 or Paint.net. and save them as 8x8 files. PNG or JPG work perfectly! note that a item can only be 8x8 nothing bigger unless this server is using a High Res client. If they are ask them what the maximum size for a sprite is.
 
+http://www.getpaint.net/index.html
+
+http://icofx.ro/
+
+http://pulkomandy.tk/projects/GrafX2
+
+These are amazing tools great for making sprites! 
+
+Now once you make your sprite you need to add the `<Texture>` to the Xml! Do it like so.
+
+    `<Texture>
+    <File>lofiObj3</File>
+    <Index>0x489</Index>
+    </Texture>` 
+
+Now for the File and Index you can usually leave that either Blank or just put ? there. The server coders add your sprites to wherever they feel fit and we set them. But, i'm a cool dude so i'm going to teach it anyway
+
+For the file look for the sprite sheet you're adding your sprite in. for this we are using 
