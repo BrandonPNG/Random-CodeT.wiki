@@ -337,7 +337,7 @@ You can add a bunch of the ActivateOnEquip to the item. You aren't limited.. But
     <ActivateOnEquip stat="0" amount="90">IncrementStat</ActivateOnEquip>
     <ActivateOnEquip stat="21" amount="9">IncrementStat</ActivateOnEquip>
 
-That above will give us +9 Defense and +90 Heal upon equipping it. You can also make it give remove a specific amount from a stat by adding a - to it. like so
+That above will give us +9 Defense and +90 Health upon equipping it. You can also make it give remove a specific amount from a stat by adding a - to it. like so
 
 `<ActivateOnEquip stat="0" amount="-90">IncrementStat</ActivateOnEquip>`
 
@@ -361,7 +361,7 @@ Good? Lets continue.
 
 **Bag type, Feed power and more**
 
-Now we need to give out item a bag type! this is what bag the item will drop in. It works like this
+Now we need to give our item a bag type! this is what bag the item will drop in. It works like this
 
 `<BagType>4</BagType>`
 
@@ -393,7 +393,7 @@ Now lets add this to our object
      <ActivateOnEquip stat="21" amount="9">IncrementStat</ActivateOnEquip>
      <BagType>4</BagType>
 
-Next we need to add the fame bonus it gives! If you don't want your item to give feed just don't add it to the code. feed power is usually up to about 6%.
+Next we need to add the fame bonus it gives! If you don't want your item to give feed just don't add it to the code. Fame Bonus is usually up to about 6%.
 
 `<FameBonus>5</FameBonus>`
 
