@@ -254,9 +254,9 @@ What are you making? if its an item that can shoot a projectile this is how its 
          <Size>75</Size>
     </Projectile>
 
-In <Projectile></Projectile> you add what it shoots, how much damage it does and how long the bullet is. and any other cool things you want it to do
+In `<Projectile></Projectile>` you add what it shoots, how much damage it does and how long the bullet is. and any other cool things you want it to do
 
-`<ObjectId>Fire Bullet</ObjectId>` here you put the ObjectId of the projectile you want to use. Remember OjbectId? 
+`<ObjectId>Fire Bullet</ObjectId>` here you put the ObjectId of the projectile you want to use. Remember ObjectId? 
 you can easily find Objects and their Ids / names on the DPS calculator. 
 
 http://www.pfiffel.com/dps/
