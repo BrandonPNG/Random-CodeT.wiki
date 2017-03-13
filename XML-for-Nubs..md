@@ -274,3 +274,52 @@ Lifetime is how far the projectile will travel. this is affected by the speed as
 Size is how big the projectile is! 
 
 
+Next i'm going to share with you some fancy things you can add to your weapon that can make it do cool things. 
+
+`<Boomerang/>` This makes your weapon projectile return to sender location
+
+`<ArmorPiercing/>` This makes the weapon ignore all defense that enemies have
+
+`<Parametric/>` This makes bullets fly around the player. The longer the lifetime the longer they will float around
+
+`<Wavy/>` This makes the projectiles wavy, The further the projectile the more wavy it gets
+
+`<MultiHit/>` Projectile does not get deleted after hitting one enemy. His everything till it hits a wall or reaches the end of its lifetime
+
+`<PassesCover/>` Projectiles don't get affected by stuff like rocks
+
+That's the end of that cool stuff. lets continue
+
+At the end of your projectile put down `</Projectile>` to close it off. If it is a weapon it should look something like this
+
+     <Object type="0x400a" id="Ring of Unbound Defense">
+     <Class>Equipment</Class>
+     <Item/>
+     <Texture>
+     <File>lofiObj6</File>
+     <Index>0x36</Index>
+     </Texture>
+     <SlotType>9</SlotType>
+     <Tier>6</Tier>
+     <Description>I'm a ring that boosts defense :D ninjas should probably wear me</Description>
+     <Projectile>
+         <ObjectId>Fire Bullet</ObjectId>
+         <Speed>130</Speed>
+         <MinDamage>150</MinDamage>
+         <MaxDamage>175</MaxDamage>
+         <LifetimeMS>260</LifetimeMS>
+         <Size>75</Size>
+    </Projectile>
+
+I'm going to end working on weapons here. If you would like to learn more about weapons and what else you can add check out this 
+
+http://www.pfiffel.com/dps/
+
+Create a weapon and take a look at it by exporting the XML and pasting it somewhere in a text editing program. I don't suggest handing in any xmls you make from it due to it not adding some things that are needed. Like sounds
+
+**Effects!**
+
+Oh boy stats! To add a new stat to your item add this
+
+`<ActivateOnEquip stat="21" amount="9">IncrementStat</ActivateOnEquip>`
+
