@@ -323,3 +323,252 @@ Oh boy stats! To add a new stat to your item add this
 
 `<ActivateOnEquip stat="21" amount="9">IncrementStat</ActivateOnEquip>`
 
+Since i'm a good bork here's all the stat ids 
+
+`Atk 20, Def 21, Wis 27, Vit 26, Dex 28, Spd 22, Mana 3, Hp 0`
+
+You can add a bunch of the ActivateOnEquip to the item. You aren't limited.. But of course try and balance your item if you're handing it to another server.
+
+    <ActivateOnEquip stat="0" amount="90">IncrementStat</ActivateOnEquip>
+    <ActivateOnEquip stat="21" amount="9">IncrementStat</ActivateOnEquip>
+
+That above will give us +9 Defense and +90 Heal upon equipping it. You can also make it give remove a specific amount from a stat by adding a - to it. like so
+
+`<ActivateOnEquip stat="0" amount="-90">IncrementStat</ActivateOnEquip>`
+
+
+Lets add it to our Object
+
+     <Object type="0x400a" id="Ring of Unbound Defense">
+     <Class>Equipment</Class>
+     <Item/>
+     <Texture>
+     <File>lofiObj6</File>
+     <Index>0x36</Index>
+     </Texture>
+     <SlotType>9</SlotType>
+     <Tier>6</Tier>
+     <Description>I'm a ring that boosts defense :D ninjas should probably wear me</Description>
+     <ActivateOnEquip stat="0" amount="90">IncrementStat</ActivateOnEquip>
+     <ActivateOnEquip stat="21" amount="9">IncrementStat</ActivateOnEquip>
+
+Good? Lets continue.
+
+**Bag type, Feed power and more**
+
+Now we need to give out item a bag type! this is what bag the item will drop in. It works like this
+
+`<BagType>4</BagType>`
+
+Pretty simple? here is all the bag ids
+
+    0 = Brown
+    1 = Pink 
+    2 = Purple
+    3 = Egg Basket
+    4 = Blue
+    5 = Cyan
+    6 = White
+
+Some private servers have custom bags and might have custom bag ids. Talk to the servers staff and see what ids are what if needed
+
+Now lets add this to our object
+
+     <Object type="0x400a" id="Ring of Unbound Defense">
+     <Class>Equipment</Class>
+     <Item/>
+     <Texture>
+     <File>lofiObj6</File>
+     <Index>0x36</Index>
+     </Texture>
+     <SlotType>9</SlotType>
+     <Tier>6</Tier>
+     <Description>I'm a ring that boosts defense :D ninjas should probably wear me</Description>
+     <ActivateOnEquip stat="0" amount="90">IncrementStat</ActivateOnEquip>
+     <ActivateOnEquip stat="21" amount="9">IncrementStat</ActivateOnEquip>
+     <BagType>4</BagType>
+
+Next we need to add the fame bonus it gives! If you don't want your item to give feed just don't add it to the code. feed power is usually up to about 6%.
+
+`<FameBonus>5</FameBonus>`
+
+You don't need to add the % in the FameBonus, just the number. 
+Lets add it to our Object
+
+
+     <Object type="0x400a" id="Ring of Unbound Defense">
+     <Class>Equipment</Class>
+     <Item/>
+     <Texture>
+     <File>lofiObj6</File>
+     <Index>0x36</Index>
+     </Texture>
+     <SlotType>9</SlotType>
+     <Tier>6</Tier>
+     <Description>I'm a ring that boosts defense :D ninjas should probably wear me</Description>
+     <ActivateOnEquip stat="0" amount="90">IncrementStat</ActivateOnEquip>
+     <ActivateOnEquip stat="21" amount="9">IncrementStat</ActivateOnEquip>
+     <BagType>4</BagType>
+     <FameBonus>5</FameBonus>
+
+If this item is a weapon now you would want to add the NumProjectiles and ArcGap. If you only have 1 projectile you don't have to add the arc gap. The arc gap is the shoot angle that the projectiles will be on. To test the arc gap go into the dps calculator i linked above, make a item with 2 or more projectiles and mess about.
+
+    <NumProjectiles>2</NumProjectiles>
+    <ArcGap>11</ArcGap>
+
+If we wanted to add projectiles it would look like 
+
+<Object type="0x400a" id="Ring of Unbound Defense">
+     <Class>Equipment</Class>
+     <Item/>
+     <Texture>
+     <File>lofiObj6</File>
+     <Index>0x36</Index>
+     </Texture>
+     <SlotType>9</SlotType>
+     <Tier>6</Tier>
+     <Description>I'm a ring that boosts defense :D ninjas should probably wear me</Description>
+     <Projectile>
+         <ObjectId>Fire Bullet</ObjectId>
+         <Speed>130</Speed>
+         <MinDamage>150</MinDamage>
+         <MaxDamage>175</MaxDamage>
+         <LifetimeMS>260</LifetimeMS>
+         <Size>75</Size>
+    </Projectile>
+    <ActivateOnEquip stat="0" amount="90">IncrementStat</ActivateOnEquip>
+    <ActivateOnEquip stat="21" amount="9">IncrementStat</ActivateOnEquip>
+    <NumProjectiles>2</NumProjectiles>
+    <ArcGap>11</ArcGap>
+    <BagType>4</BagType>
+    <FameBonus>5</FameBonus>
+
+But our ring shouldn't shoot.. So we don't add that, lets continue
+
+Next we add the Feed power. This is how much feed the item will give when you feet it to a pet, It looks like this
+
+`<feedPower>325</feedPower>`
+
+Pretty straight forward yea? lets add it
+
+     <Object type="0x400a" id="Ring of Unbound Defense">
+     <Class>Equipment</Class>
+     <Item/>
+     <Texture>
+     <File>lofiObj6</File>
+     <Index>0x36</Index>
+     </Texture>
+     <SlotType>9</SlotType>
+     <Tier>6</Tier>
+     <Description>I'm a ring that boosts defense :D ninjas should probably wear me</Description>
+     <ActivateOnEquip stat="0" amount="90">IncrementStat</ActivateOnEquip>
+     <ActivateOnEquip stat="21" amount="9">IncrementStat</ActivateOnEquip>
+     <BagType>4</BagType>
+     <FameBonus>5</FameBonus>
+     <feedPower>325</feedPower>
+
+Finally to end this off we add our Display name! This is what shows up in game. Everyone will see this so give it a unique name! something cool.
+
+`<DisplayId>Ring of Defense and Health</DisplayId>`
+
+Now you might see this come up
+
+`<DisplayId>{equip.Ring_of_Unbound_Defense}</DisplayId>`
+
+Don't. Remove the {Equip.} and anything and just do it as shown above.
+
+Now lets add it to our item.
+
+     <Object type="0x400a" id="Ring of Unbound Defense">
+     <Class>Equipment</Class>
+     <Item/>
+     <Texture>
+     <File>lofiObj6</File>
+     <Index>0x36</Index>
+     </Texture>
+     <SlotType>9</SlotType>
+     <Tier>6</Tier>
+     <Description>I'm a ring that boosts defense :D ninjas should probably wear me</Description>
+     <ActivateOnEquip stat="0" amount="90">IncrementStat</ActivateOnEquip>
+     <ActivateOnEquip stat="21" amount="9">IncrementStat</ActivateOnEquip>
+     <BagType>4</BagType>
+     <FameBonus>5</FameBonus>
+     <feedPower>325</feedPower>
+     <DisplayId>Ring of Defense and Health</DisplayId>
+
+And finally we close our object with 
+`</Object>`
+
+     <Object type="0x400a" id="Ring of Unbound Defense">
+     <Class>Equipment</Class>
+     <Item/>
+     <Texture>
+     <File>lofiObj6</File>
+     <Index>0x36</Index>
+     </Texture>
+     <SlotType>9</SlotType>
+     <Tier>6</Tier>
+     <Description>I'm a ring that boosts defense :D ninjas should probably wear me</Description>
+     <ActivateOnEquip stat="0" amount="90">IncrementStat</ActivateOnEquip>
+     <ActivateOnEquip stat="21" amount="9">IncrementStat</ActivateOnEquip>
+     <BagType>4</BagType>
+     <FameBonus>5</FameBonus>
+     <feedPower>325</feedPower>
+     <DisplayId>Ring of Defense and Health</DisplayId>
+     </Object>
+
+There you go! you have created a perfect working XML for a rotmg server! Xmls are really easy and once you do it once you'll learn what does what pretty fast. Its pretty self explanatory! below I'm going to put 2 working Sword and Ring XMLs so you can see what a working and good Weapon/Ring XML looks like. Here take 2 medals
+
+🥇 🥇 
+
+If you have any questions feel free to message me on discord. also I don't accept random friend requests so don't bother 
+
+**Weapon - XML**
+
+     <Object type="0x2303" id="Sword of Illumination">
+      <Class>Equipment</Class>
+      <Item/>
+      <Texture>
+         <File>lofiObj3</File>
+         <Index>0x4CC</Index>
+      </Texture>
+      <SlotType>1</SlotType>
+      <Description>{equip.A_sword_that,_when_held_by_one_true_of_heart,_will_release_}</Description>
+      <RateOfFire>1</RateOfFire>
+      <Sound>weapon/glass_sword</Sound>
+      <Projectile>
+         <ObjectId>Fire Bullet</ObjectId>
+         <Speed>130</Speed>
+         <MinDamage>150</MinDamage>
+         <MaxDamage>175</MaxDamage>
+         <LifetimeMS>260</LifetimeMS>
+         <Size>75</Size>
+      </Projectile>
+      <BagType>6</BagType>
+      <FameBonus>6</FameBonus>
+      <NumProjectiles>2</NumProjectiles>
+      <ArcGap>40</ArcGap>
+      <OldSound>bladeSwing</OldSound>
+      <feedPower>800</feedPower>
+      <Soulbound/>
+      <DisplayId>{equip.Sword_of_Illumination}</DisplayId>
+   </Object>
+
+Ring - XML
+
+     <Object type="0xba3" id="Ring of Unbound Attack">
+      <Class>Equipment</Class>
+      <Item/>
+      <Texture>
+         <File>lofiObj3</File>
+         <Index>0x488</Index>
+      </Texture>
+      <SlotType>9</SlotType>
+      <Tier>6</Tier>
+      <Description>{equip.A_huge,_flawless_spinel_set_in_a_stunningly_beautiful_gold_}</Description>
+      <ActivateOnEquip stat="20" amount="9">IncrementStat</ActivateOnEquip>
+      <BagType>4</BagType>
+      <FameBonus>5</FameBonus>
+      <feedPower>325</feedPower>
+      <DisplayId>{equip.Ring_of_Unbound_Attack}</DisplayId>
+   </Object>
