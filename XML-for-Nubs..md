@@ -1,7 +1,7 @@
 # Intro
 
 We all like to sprite items. Some people would love to see their items come to life! 
-Making a butt-ton of XMLs for server coders like me can get annoying. So we sometimes just say no to ideas if the spriter cannot make XMLs. Well, fear not! For I am here to help you create some of your items! 
+For server owners making a butt-ton of XMLs can get annoying. So we sometimes just say no to ideas if the spriter cannot make XMLs. Well, fear not! For I am here to help you create some of your items! 
 
 Check this out. XML introduction by W3Schools.com Its a pretty great place to learn things! I suggest you take a look and read the intro to Xmls here https://www.w3schools.com/xml/xml_whatis.asp
 
@@ -34,4 +34,23 @@ and type="0x400" Up to type="0x460"
 Now after you choose a snazzy combo of numbers for the object put it like this!
 
 <Object type="0x400a">
+
+Next we create the ID of the item. The id of a XML can be anything, but most of the time its just the name. Ids look like this 
+
+id="Ring of Unbound Attack"
+
+See where ring of unbound attack is? you can change that to whatever you want! You can even name it Drake-is-a-Nub and make it show Flamethrower in game. I will get into that later down the road.
+
+Now we add this into the Object we are creating for our item, like this!
+
+<Object type="0x400a" id="Ring of Unbound Attack">
+
+That's it! Easy right? this is all you do for the start of the item. Now you cannot set the object type or id as an existing item, doing so can cause errors in loot tables for enemies and make the consoles for server go wacky. Try and set these to something that is not used, if it conflicts we just normally change it to something that isn't bothering other items. 
+
+at the end of a XML all you add is - 
+
+</Object>
+
+This closes off the XML. Then we make more under them in the code
+
 
