@@ -3,6 +3,8 @@
 We all like to sprite items. Some people would love to see their items come to life! 
 For server owners making a butt-ton of XMLs can get annoying. So we sometimes just say no to ideas if the spriter cannot make XMLs. Well, fear not! For I am here to help you create some of your items! 
 
+( Note this tutorial is for items. NOT enemies )
+
 Check this out. XML introduction by W3Schools.com Its a pretty great place to learn things! I suggest you take a look and read the intro to Xmls here https://www.w3schools.com/xml/xml_whatis.asp
 
 For this i suggest NotePad++ 
@@ -53,4 +55,24 @@ at the end of a XML all you add is -
 
 This closes off the XML. Then we make more under them in the code
 
+Now, lets get into making things inside of our object!
 
+**Class**
+
+Class is pretty straight forward. No, its not where you put what class the item is for.. like Assassin. 
+
+<Class>Necromancer</Class>
+
+That's wrong. Stop!
+
+You put what the object is! An example would be Equipment!
+
+<Class>Equipment</Class>
+<Class>Character</Class>
+
+You get the point right? 
+
+Now your XML should look like this (I'm using ring of defense as an example. You can do whatever you want!)
+
+<Object type="0x400a" id="Ring of Unbound Defense">
+<Class>Equipment</Class>
