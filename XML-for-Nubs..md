@@ -74,5 +74,5 @@ You get the point right?
 
 Now your XML should look like this (I'm using ring of defense as an example. You can do whatever you want!)
 
-<Object type="0x400a" id="Ring of Unbound Defense">
-<Class>Equipment</Class>
+`<Object type="0x400a" id="Ring of Unbound Defense">
+<Class>Equipment</Class>`
