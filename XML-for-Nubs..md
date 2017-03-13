@@ -105,3 +105,16 @@ Now once you make your sprite you need to add the `<Texture>` to the Xml! Do it 
 Now for the File and Index you can usually leave that either Blank or just put ? there. The server coders add your sprites to wherever they feel fit and we set them. But, i'm a cool dude so i'm going to teach it anyway
 
 For the file look for the sprite sheet you're adding your sprite in. for this we are using 
+
+EmbeddedAssets_lofiObj6Embed_.png
+
+For the file just put lofiObj6 and leave out the EmbeddedAssets_ and Embed.png 
+Like so
+
+`<File>lofiObj6</File>`
+
+Next up is the Index! these are a bit more complicated so here's a picture to help you out.
+
+
+
+
