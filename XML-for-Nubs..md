@@ -74,5 +74,16 @@ You get the point right?
 
 Now your XML should look like this (I'm using ring of defense as an example. You can do whatever you want!)
 
-`<Object type="0x400a" id="Ring of Unbound Defense">
-<Class>Equipment</Class>`
+    `<Object type="0x400a" id="Ring of Unbound Defense">
+     <Class>Equipment</Class>`
+
+Next for an item all you put is <Item/>. Like so
+
+    `<Object type="0x400a" id="Ring of Unbound Defense">
+     <Class>Equipment</Class>
+     <Item/>`
+
+**Sprites!!!**
+
+Y'all were waiting for this huh? Well now's your time! let your mind run wild and create something awesome for your or another server! WAIT! I can already hear you typing Rotmg Art Maker! Well don't. Servers have no way of downloading these items and using them for the server unless we copy it pixel for pixel. use something like Icofx, Grafx2 or Paint.net
+
