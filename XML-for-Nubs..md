@@ -135,9 +135,74 @@ Now lets add the sprites into your Object, like so
 
 Ah yes.. The gold ol Ring of unbound defense that looks like a Elvish craft quiver. Next we do the slot type. 
 
-**SlotType **
+**SlotType**
 
 Pretty simple, What slot does this item to into? well you specify that here
 
 `<SlotType>9</SlotType>`
 
+Thanks to Cameron from MPGH for this list. Here is every slot type
+
+    ID:	Usable Characters: Type:
+    1	Warrior, Knight, Paladin - Weapon (Sword)	
+    2	Rogue, Assassin, Trickster - Weapon (Dagger)
+    3	Archer, Huntress - Weapon (Bow)
+    4	Priest - Armor (Cloth)
+    5	Knight - Special (Helm)
+    6	Archer, Huntress, Rogue, Assassin, Trickster - Armor (Leather)
+    7	Warrior, Knight, Paladin - Armor (Heavy)
+    8	Priest, Sorcerer - Weapon (Wand)
+    9	All Chars - Ring
+    10	Nothing?
+    11	Wizard - Special (Spell)
+    12	Paladin - Special (Seal)
+    13	Rogue - Special (Cloak)
+    14	Wizard, Priest, Necromancer, Mystic, Sorcerer - Armor (Robe)
+    15	Archer - Special (Quiver)
+    16	Warrior - Special (Helm?)
+    17	Wizard, Necromancer, Mystic - Weapon (Staff)
+    18	Assassin - Special (Poison)
+    19	Necromancer - Special (Skull)
+    20	Huntress - Special (Trap)
+    21	Mystic - Special (Orb)
+    22	Trickster - Special (Prism)
+    23	Sorcerer - Special (Scepter)
+
+After setting what the slot type is. Add it to the object!
+
+
+     <Object type="0x400a" id="Ring of Unbound Defense">
+     <Class>Equipment</Class>
+     <Item/>
+     <Texture>
+     <File>lofiObj6</File>
+     <Index>0x36</Index>
+     </Texture>
+     <SlotType>9</SlotType>
+
+Good? Lets continue 
+
+**Tier**
+
+This is pretty simple. Add this next
+
+ `<Tier>6</Tier>`
+
+Tiers go like this
+
+    Weapon 1 - 12
+    Ability 1 - 6
+    Armor 1 - 13
+    Ring 1 - 6
+
+Now there are higher tier items like Staff of the Vital Unity. But these aren't coded in most if not all servers. So if you want to make a higher tier item then whats shown above don't put `<Tier>6</Tier>` at all! just remove it, same goes for any UT items. Just remove the Tier all together. Now lets add it to our object
+
+     <Object type="0x400a" id="Ring of Unbound Defense">
+     <Class>Equipment</Class>
+     <Item/>
+     <Texture>
+     <File>lofiObj6</File>
+     <Index>0x36</Index>
+     </Texture>
+     <SlotType>9</SlotType>
+     <Tier>6</Tier>
