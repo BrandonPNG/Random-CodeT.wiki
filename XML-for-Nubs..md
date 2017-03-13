@@ -22,36 +22,36 @@ Lets get started!
 
 When creating an item xml you always start off with object
 
-<Object>
+`<Object>`
 
 Next we add the Object Type! This can be a random combo of numbers and letters
 
-type="0xba3"
+`type="0xba3"`
 
 That's what an object type looks like. I don't know if a bunch of tutorials teach this but do NOT put it super high for your items. The server wont load it fast enough and cause it to be an Art tile in the main screen! Making things lag out when you use it in game. Object types that work, that i have found are
 
-type="0x400a" Up to type="0x500a"
-and type="0x400" Up to type="0x460" 
+`type="0x400a"` Up to `type="0x500a"`
+`and type="0x400"` Up to `type="0x460"` 
 
 Now after you choose a snazzy combo of numbers for the object put it like this!
 
-<Object type="0x400a">
+`<Object type="0x400a">`
 
 Next we create the ID of the item. The id of a XML can be anything, but most of the time its just the name. Ids look like this 
 
-id="Ring of Unbound Attack"
+`id="Ring of Unbound Attack"`
 
 See where ring of unbound attack is? you can change that to whatever you want! You can even name it Drake-is-a-Nub and make it show Flamethrower in game. I will get into that later down the road.
 
 Now we add this into the Object we are creating for our item, like this!
 
-<Object type="0x400a" id="Ring of Unbound Attack">
+`<Object type="0x400a" id="Ring of Unbound Attack">`
 
 That's it! Easy right? this is all you do for the start of the item. Now you cannot set the object type or id as an existing item, doing so can cause errors in loot tables for enemies and make the consoles for server go wacky. Try and set these to something that is not used, if it conflicts we just normally change it to something that isn't bothering other items. 
 
 at the end of a XML all you add is - 
 
-</Object>
+`</Object>`
 
 This closes off the XML. Then we make more under them in the code
 
@@ -61,18 +61,18 @@ Now, lets get into making things inside of our object!
 
 Class is pretty straight forward. No, its not where you put what class the item is for.. like Assassin. 
 
-<Class>Necromancer</Class>
+`<Class>Necromancer</Class>`
 
 That's wrong. Stop!
 
 You put what the object is! An example would be Equipment!
 
-<Class>Equipment</Class>
-<Class>Character</Class>
+`<Class>Equipment</Class>`
+`<Class>Character</Class>`
 
 You get the point right? 
 
 Now your XML should look like this (I'm using ring of defense as an example. You can do whatever you want!)
 
-<Object type="0x400a" id="Ring of Unbound Defense">
-<Class>Equipment</Class>
+`<Object type="0x400a" id="Ring of Unbound Defense">
+<Class>Equipment</Class>`
