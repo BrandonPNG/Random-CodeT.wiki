@@ -140,7 +140,9 @@ Ah yes.. The gold ol Ring of unbound defense that looks like a Elvish craft quiv
 
 **SlotType**
 
-Pretty simple, What slot does this item to into? well you specify that here
+Pretty simple, What slot does this item go into? well you specify that here
+
+So if you want it for example to be a staff you would set the slot type to 17
 
 `<SlotType>9</SlotType>`
 
