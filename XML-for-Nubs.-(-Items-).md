@@ -361,11 +361,11 @@ Good? Let's continue.
 
 **Bag type, Feed power and more**
 
-Now we need to give our item a bag type! this is what bag the item will drop in. It works like this
+Now we need to give our item a bag type! this is what bag the item will drop in. It works like this.
 
 `<BagType>4</BagType>`
 
-Pretty simple? here is all the bag ids
+Pretty simple? here are all the bag ids.
 
     0 = Brown
     1 = Pink 
@@ -375,9 +375,7 @@ Pretty simple? here is all the bag ids
     5 = Cyan
     6 = White
 
-Some private servers have custom bags and might have custom bag ids. Talk to the servers staff and see what ids are what if needed
-
-Now lets add this to our object
+Now let's add this to our object
 
      <Object type="0x400a" id="Ring of Unbound Defense">
      <Class>Equipment</Class>
@@ -393,12 +391,12 @@ Now lets add this to our object
      <ActivateOnEquip stat="21" amount="9">IncrementStat</ActivateOnEquip>
      <BagType>4</BagType>
 
-Next we need to add the fame bonus it gives! If you don't want your item to give feed just don't add it to the code. Fame Bonus is usually up to about 6%.
+Next, we need to add the fame bonus it gives! If you don't want your item to give a Fame Bonus just don't add it to the code. Fame Bonus is usually up to about 6%. ( Omni gives 7% )
 
 `<FameBonus>5</FameBonus>`
 
 You don't need to add the % in the FameBonus, just the number. 
-Lets add it to our Object
+Let's add it to our Object
 
 
      <Object type="0x400a" id="Ring of Unbound Defense">
@@ -416,7 +414,7 @@ Lets add it to our Object
      <BagType>4</BagType>
      <FameBonus>5</FameBonus>
 
-If this item is a weapon now you would want to add the NumProjectiles and ArcGap. If you only have 1 projectile you don't have to add the arc gap. The arc gap is the shoot angle that the projectiles will be on. To test the arc gap go into the dps calculator i linked above, make a item with 2 or more projectiles and mess about.
+IF THIS ITEM IS A WEAPON now you would want to add the NumProjectiles and ArcGap. If you only have 1 projectile you don't have to add the arc gap. The arc gap is the shooting angle that the projectiles will be on. To test the arc gap go into the DPS calculator I linked above, make an item with 2 or more projectiles and mess about.
 
     <NumProjectiles>2</NumProjectiles>
     <ArcGap>11</ArcGap>
@@ -448,13 +446,13 @@ If we wanted to add projectiles it would look like
     <BagType>4</BagType>
     <FameBonus>5</FameBonus>
 
-But our ring shouldn't shoot.. So we don't add that, lets continue
+But our ring shouldn't shoot... So we don't add that, let's continue
 
-Next we add the Feed power. This is how much feed the item will give when you feet it to a pet, It looks like this
+Next, we add the Feed power. This is how much feed the item will give when you feed it to a pet, It looks like this.
 
 `<feedPower>325</feedPower>`
 
-Pretty straight forward yea? lets add it
+Pretty straight forward yeah? let's add it
 
      <Object type="0x400a" id="Ring of Unbound Defense">
      <Class>Equipment</Class>
@@ -472,17 +470,11 @@ Pretty straight forward yea? lets add it
      <FameBonus>5</FameBonus>
      <feedPower>325</feedPower>
 
-Finally to end this off we add our Display name! This is what shows up in game. Everyone will see this so give it a unique name! something cool.
+Finally, to end this off we add our Display name! This is what shows up in game. Everyone will see this so give it a unique name! something cool.
 
 `<DisplayId>Ring of Defense and Health</DisplayId>`
 
-Now you might see this come up
-
-`<DisplayId>{equip.Ring_of_Unbound_Defense}</DisplayId>`
-
-Don't. Remove the {Equip.} and anything and just do it as shown above.
-
-Now lets add it to our item.
+Now, let's add it to our item.
 
      <Object type="0x400a" id="Ring of Unbound Defense">
      <Class>Equipment</Class>
@@ -501,7 +493,7 @@ Now lets add it to our item.
      <feedPower>325</feedPower>
      <DisplayId>Ring of Defense and Health</DisplayId>
 
-And finally we close our object with 
+And finally, we close our object with 
 `</Object>`
 
      <Object type="0x400a" id="Ring of Unbound Defense">
@@ -522,11 +514,11 @@ And finally we close our object with
      <DisplayId>Ring of Defense and Health</DisplayId>
      </Object>
 
-There you go! you have created a perfect working XML for a rotmg server! Xmls are really easy and once you do it once you'll learn what does what pretty fast. Its pretty self explanatory! below I'm going to put 2 working Sword and Ring XMLs so you can see what a working and good Weapon/Ring XML looks like. Here take 2 medals
+There you go! you have created a perfect working XML for Deca Games! Xmls are really easy and once you do it for a bit and get the basics down, It won't take you long to become a pro! below I'm going to put 2 working Sword and Ring XMLs so you can see what a working and good Weapon/Ring XML looks like. Here take 2 medals.
 
 🥇 🥇 
 
-If you have any questions feel free to message me on discord. also I don't accept random friend requests so don't bother 
+If you have any questions feel free to message me on discord. also, I don't accept random friend requests so don't bother 
 
 **Weapon - XML**
 
