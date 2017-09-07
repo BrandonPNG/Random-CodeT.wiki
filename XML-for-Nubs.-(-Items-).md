@@ -1,13 +1,11 @@
 # Intro
 
-We all like to sprite items. Some people would love to see their items come to life! 
-For server owners making a butt-ton of XMLs can get annoying. So we sometimes just say no to ideas if the spriter cannot make XMLs. Well, fear not! For I am here to help you create some of your items! 
+We all like to sprite items. Some people would love to see their things come to life! 
+Now that deca games have released some XML tutorials for UGC, I thought I'd update this item making tutorial I made a while ago for people who want to make items! 
 
-( Note this tutorial is for items. NOT enemies )
+Check this out. XML introduction by W3Schools.com Its a pretty great place to learn! I suggest you take a look and read the intro to Xmls here https://www.w3schools.com/xml/xml_whatis.asp
 
-Check this out. XML introduction by W3Schools.com Its a pretty great place to learn things! I suggest you take a look and read the intro to Xmls here https://www.w3schools.com/xml/xml_whatis.asp
-
-For this i suggest NotePad++ 
+For this I suggest NotePad++. 
 https://notepad-plus-plus.org/
 
 After that come on back and we can get started!
@@ -16,24 +14,24 @@ After that come on back and we can get started!
 
 Welcome back! did you actually read the link? Probably not. But if you did read it, here's a medal 🥇 
 
-Lets get started!
+Let's get started!
 
 **Object**
 
-When creating an item xml you always start off with object
+When creating an item XML you always start off with object.
 
 `<Object>`
 
-Next we add the Object Type! This can be a random combo of numbers and letters
+Next, we add the Object Type! This can be a random combination of numbers and letters.
 
 `type="0xba3"`
 
-That's what an object type looks like. I don't know if a bunch of tutorials teach this but do NOT put it super high for your items. The server wont load it fast enough and cause it to be an Art tile in the main screen! Making things lag out when you use it in game. Also for the love of god if you're a server owner do not use Addition.Xml. Object types that work, that i know of are
+That's what an object type looks like. I don't know if a bunch of tutorials teach this but do NOT put it super high for your items. The game won't be able to load it fast enough and cause it to be an Art tile on the main screen, and making things lag out when you use it in game.
 
 `type="0x400a"` Up to `type="0x500a"`
 `and type="0x400"` Up to `type="0x460"` 
 
-Now after you choose a snazzy combo of numbers and or letters for the object type put it like this!
+Now after you choose a combo of numbers and or letters for the object type put it like this!
 
 `<Object type="0x400a">`
 
@@ -42,29 +40,29 @@ http://www.binaryhexconverter.com/decimal-to-hex-converter
 
 Thanks to Mini for pointing that out~
 
-Next we create the ID of the item. The id of a XML can be anything, but most of the time its just the name. Ids look like this 
+Next, we create the ID of the item. The id of an XML can be anything, but most of the time its just the name. IDs look like this 
 
 `id="Ring of Unbound Attack"`
 
-See where ring of unbound attack is? you can change that to whatever you want! You can even name it Drake-is-a-Nub and make it show Flamethrower in game. I will get into that later down the road.
+See where Ring of Unbound Attack is? you can change that to whatever you want! You can even name it Drake-is-a-Nub and make it show Flamethrower in game. I will get to that later down the road.
 
 Now we add this into the Object we are creating, like this!
 
 `<Object type="0x400a" id="Ring of Unbound Attack">`
 
-That's it! Easy right? this is all you do for the start of the item. Now you cannot set the object type or id as an existing item, doing so can cause errors in loot tables for enemies and make the consoles for servers go wacky. Try and set these to something that is not used, if it conflicts we just normally change it to something that isn't bothering other items. 
+That's it! Easy right? this is all you do for the start of the item. Now you cannot set the object type or id as an existing item, doing so can cause errors in loot tables for enemies. Try and set these to something that is not used, if it conflicts it will be changed by deca, assuming they use your item ;) 
 
-at the end of an XML all you add is - 
+at the end of an XML, all you add is - 
 
 `</Object>`
 
 This closes off the XML.
 
-Now, lets get into making things inside of our object!
+Now, let's get into making things inside of our object!
 
 **Class**
 
-Class is pretty straight forward. No, its not where you put what class the item is for.. like Assassin. 
+The Class is pretty straight forward. No, it's not where you put what class the item is for.. like Assassin. 
 
 `<Class>Necromancer</Class>`
 
@@ -75,12 +73,12 @@ You put what the object is, An example would be Equipment!
 `<Class>Equipment</Class>`
 `<Class>Character</Class>`
 
-Now your XML should look like this (I'm using ring of defense as an example. You can do whatever you want!)
+Now your XML should look like this (I'm using a ring of defense as an example. You can do whatever you want!)
 
     `<Object type="0x400a" id="Ring of Unbound Defense">
      <Class>Equipment</Class>`
 
-Next for an item all you put is <Item/>. Like so
+Next, for an item, all you put is <Item/>. Like so
 
     `<Object type="0x400a" id="Ring of Unbound Defense">
      <Class>Equipment</Class>
@@ -88,28 +86,28 @@ Next for an item all you put is <Item/>. Like so
 
 **Sprites!!!**
 
-Y'all were waiting for this huh? Well now's your time! let your mind run wild and create something awesome for your or another server! WAIT! I can already hear you typing Rotmg Art Maker! Well don't. Servers have no way of downloading these items and using them for the server unless we copy it pixel for pixel. use something like Icofx, Grafx2 or Paint.net. and save them as 8x8 files. PNG or JPG work perfectly! note that a item can only be 8x8 nothing bigger unless this server is using a High Res client. If they are ask them what the maximum size for a sprite is.
-
+Y'all were waiting for this huh? Well now's your time! let your mind run wild and create something awesome for your item! WAIT! I can already hear you typing Rotmg Art Maker! Well, don't. People have no way of downloading these items and using them for the server unless they copy it pixel for pixel. use something like Icofx, Grafx2 or Paint.net. and save them as 8x8 files. PNGs work perfectly! note that an item can only be 8x8 and nothing bigger.
 http://www.getpaint.net/index.html
 
 http://icofx.ro/
 
 http://pulkomandy.tk/projects/GrafX2
 
-These are amazing tools great for making sprites! 
+These are amazing tools. great for making sprites! 
 
-Now once you make your sprite you need to add the `<Texture>` to the Xml! Do it like so.
+Now once you make your sprite you need to add the `<Texture>` to the XML! Do it like so.
 
     `<Texture>
     <File>lofiObj3</File>
     <Index>0x489</Index>
     </Texture>` 
 
-Now for the File and Index you can usually leave that either Blank or just put ? there. The server coders add your sprites to wherever they feel fit and we set them. But, i'm a cool dude so i'm going to teach it anyway
+Now for the File and Index, you can usually leave that either Blank or just put? there. I'm assuming deca will just add it where ever they want. But, I'm a cool dude so I'm going to teach it anyway.
 
-For the file look for the sprite sheet you're adding your sprite in. for this we are using 
+For the file look for the sprite sheet, you're adding your sprite in. for this, we are using 
 
 EmbeddedAssets_lofiObj6Embed_.png
+( You can find sprite sheets on https://static.drips.pw/rotmg/testing/current/sheets/ )
 
 For the file just put lofiObj6 and leave out the EmbeddedAssets_ and Embed.png 
 Like so
@@ -120,13 +118,13 @@ Next up is the Index! these are a bit more complicated so here's a picture to he
 
 ![](https://github.com/BorksGreatMemes/Random-CodeT/blob/master/5b2b7bac20d54047ab1698db292412ad.png)
 
-So lets say we want our sprite to be in the spot of the Elvish Craft Quiver. Your index would look like
+So let's say we want our sprite to be in the spot of the Elvish Craft Quiver. Your index would look like
 
 ` <Index>0x36</Index>`
 
-It might take some time to get it memorized but this is how it works. After a bit, it wont be so hard!
+It might take some time to get it memorized but this is how it works. After a bit, it won't be so hard!
 
-Now lets add the sprites into your Object, like so
+Now let's add the sprites into your Object, like so
 
      <Object type="0x400a" id="Ring of Unbound Defense">
      <Class>Equipment</Class>
@@ -136,7 +134,7 @@ Now lets add the sprites into your Object, like so
      <Index>0x36</Index>
      </Texture>
 
-Ah yes.. The gold ol Ring of unbound defense that looks like a Elvish craft quiver. Next we do the slot type. 
+Ah yes. The good ol Ring of unbound defense that looks like an Elvish craft quiver. Next, we do the slot type. 
 
 **SlotType**
 
@@ -195,12 +193,12 @@ This is pretty simple. Add this next
 
 Tiers go like this
 
-    Weapon 1 - 12
+    Weapon 1 - 13 
     Ability 1 - 6
-    Armor 1 - 13
+    Armor 1 - 14
     Ring 1 - 6
 
-Now there are higher tier items like Staff of the Vital Unity. But these aren't coded in most if not all servers. So if you want to make a higher tier item then whats shown above don't put `<Tier>6</Tier>` at all! just remove it, same goes for any UT items. Just remove the Tier all together. Now lets add it to our object
+If you want to make a higher tier item then whats shown above don't put `<Tier>6</Tier>` at all! just remove it, same goes for any UT items. Just remove the Tier altogether. Now let's add it to our object!
 
      <Object type="0x400a" id="Ring of Unbound Defense">
      <Class>Equipment</Class>
@@ -214,8 +212,8 @@ Now there are higher tier items like Staff of the Vital Unity. But these aren't 
 
 **Description**
 
-I'm sure you know what a description is? right?.. I hope so... 
-make a description using this
+I'm sure you know what a description is? right?. I hope so... 
+make a description using this.
 
  `<Description>I'm a ring that boosts defense :D ninjas should probably wear me</Description>`
 
@@ -223,9 +221,9 @@ Sometimes you might see them like this.
 
  `<Description>{equip.A_sword_that,_when_held_by_one_true_of_heart,_will_release_}</Description>`
 
-Don't do that. 
+Don't do that. ( I don't know if deca does it. But who cares both works. )
 
-Lets add this description to our item! 
+Let's add this description to our item! 
 
      <Object type="0x400a" id="Ring of Unbound Defense">
      <Class>Equipment</Class>
@@ -238,14 +236,14 @@ Lets add this description to our item!
      <Tier>6</Tier>
      <Description>I'm a ring that boosts defense :D ninjas should probably wear me</Description>
 
-Simple yea? Lets continue!
+Simple, yeah? Let's continue!
 
 
 
 
 ### What are you making?
 
-What are you making? if its an item that can shoot a projectile this is how its done
+What are you making? if it's an item that can shoot a projectile this is how it's done
 
     <Projectile>
          <ObjectId>Fire Bullet</ObjectId>
@@ -256,46 +254,46 @@ What are you making? if its an item that can shoot a projectile this is how its 
          <Size>75</Size>
     </Projectile>
 
-In `<Projectile></Projectile>` you add what it shoots, how much damage it does and how long the bullet is. and any other cool things you want it to do
+In `<Projectile></Projectile>` you and what it shoots, how much damage it does and how long the bullet is. And any other cool things you want it to do.
 
 `<ObjectId>Fire Bullet</ObjectId>` here you put the ObjectId of the projectile you want to use. Remember ObjectId? 
-you can easily find Objects and their Ids / names on the DPS calculator. 
+you can easily find Objects and their Ids/names on the DPS calculator. 
 
 http://www.pfiffel.com/dps/
 
     <MinDamage>150</MinDamage>
     <MaxDamage>175</MaxDamage>
 
-I'm sure you know what this means. Minimum amount of damage that can be done and the maximum that can be done.
+I'm sure you know what this means. The minimum amount of damage that can be done and the maximum that can be done.
 
 `<Speed>130</Speed>`
 
-How fast the projectile will travel when shot. This also effects the lifetime!
+How fast the projectile will travel when shot. This also affects how long the projectile will last!!
 
 `<LifetimeMS>260</LifetimeMS>`
 
-Lifetime is how far the projectile will travel. this is affected by the speed as well! 
+Lifetime is how far the projectile will travel. this is affected by the speed of the projectile as well! 
 
 `<Size>75</Size>` 
 
 Size is how big the projectile is! 
 
 
-Next i'm going to share with you some fancy things you can add to your weapon that can make it do cool things. 
+Next, I'm going to share with you some fancy things you can add to your weapon that can make it do cool stuff. 
 
-`<Boomerang/>` This makes your weapon projectile return to sender location
+`<Boomerang/>` This makes your weapon projectile return to sender location.
 
-`<ArmorPiercing/>` This makes the weapon ignore all defense that enemies have
+`<ArmorPiercing/>` This makes the weapon ignore all defense that enemies have.
 
-`<Parametric/>` This makes bullets fly around the player. The longer the lifetime the longer they will float around
+`<Parametric/>` This makes bullets fly around the player. The longer the lifetime the longer they will float around.
 
-`<Wavy/>` This makes the projectiles wavy, The further the projectile the more wavy it gets
+`<Wavy/>` This makes the projectiles wavy, The further the projectile the wavier it gets.
 
-`<MultiHit/>` Projectile does not get deleted after hitting one enemy. His everything till it hits a wall or reaches the end of its lifetime
+`<MultiHit/>` Projectile does not get deleted after hitting one enemy. His everything till it hits a wall or reaches the end of its lifetime.
 
-`<PassesCover/>` Projectiles don't get affected by stuff like rocks
+`<PassesCover/>` Projectiles don't get affected by stuff like rocks.
 
-That's the end of that cool stuff. lets continue
+That's the end of that. let's continue
 
 At the end of your projectile put down `</Projectile>` to close it off. If it is a weapon it should look something like this
 
@@ -322,29 +320,29 @@ I'm going to end working on weapons here. If you would like to learn more about 
 
 http://www.pfiffel.com/dps/
 
-Create a weapon and take a look at it by exporting the XML and pasting it somewhere in a text editing program. I don't suggest handing in any xmls you make from it due to it not adding some things that are needed. Like sounds
+Create a weapon and take a look at it by exporting the XML and pasting it somewhere in a text editing program. I don't suggest handing in any XMLs you make from it due to it not adding some things that are needed. Like sounds.
 
 **Effects!**
 
-Oh boy stats! To add a new stat to your item add this
+Oh boy stats! To add a new stat to your item add this.
 
 `<ActivateOnEquip stat="21" amount="9">IncrementStat</ActivateOnEquip>`
 
-Since i'm a good bork here's all the stat ids 
+Here are all the stat IDs.
 
-`Atk 20, Def 21, Wis 27, Vit 26, Dex 28, Spd 22, Mana 3, Hp 0`
+`Atk 20, Def 21, Wis 27, Vit 26, Dex 28, Spd 22, Mana 3, Hp 0.`
 
-You can add a bunch of the ActivateOnEquip to the item. You aren't limited.. But of course try and balance your item if you're handing it to another server.
+You can add a bunch of the ActivateOnEquip to the item. You aren't limited... But of course, try and balance your item if you're handing it into Deca.
 
     <ActivateOnEquip stat="0" amount="90">IncrementStat</ActivateOnEquip>
     <ActivateOnEquip stat="21" amount="9">IncrementStat</ActivateOnEquip>
 
-That above will give us +9 Defense and +90 Health upon equipping it. You can also make it give remove a specific amount from a stat by adding a - to it. like so
+That above will give us +9 Defense and +90 Health upon equipping it. You can also make it remove a specific amount from a stat by adding a - to it. like so
 
 `<ActivateOnEquip stat="0" amount="-90">IncrementStat</ActivateOnEquip>`
 
 
-Lets add it to our Object
+Let's add it to our Object
 
      <Object type="0x400a" id="Ring of Unbound Defense">
      <Class>Equipment</Class>
@@ -359,7 +357,7 @@ Lets add it to our Object
      <ActivateOnEquip stat="0" amount="90">IncrementStat</ActivateOnEquip>
      <ActivateOnEquip stat="21" amount="9">IncrementStat</ActivateOnEquip>
 
-Good? Lets continue.
+Good? Let's continue.
 
 **Bag type, Feed power and more**
 
